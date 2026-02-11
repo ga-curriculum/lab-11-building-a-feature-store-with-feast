@@ -1,0 +1,6 @@
+# This file exists to preserve the data/ directory in version control.
+# Git does not track empty directories.
+#
+# When running the lab:
+# 1. Run `python user_stats.py` to generate user_stats.parquet
+# 2. The Feast registry and online store will also be created here
